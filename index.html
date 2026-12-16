@@ -460,7 +460,7 @@
              alt="Meal-prep containers of sliced steak, Mongolian beef, lemon chicken, roasted vegetables and a quinoa bowl" />
         <div class="banner-text">
           <h1>Scratch Culinary</h1>
-          <p>Meal picks for Monday Dec 14 &amp; Wednesday Dec 16</p>
+          <p>Meal picks for Monday December 21 &amp; Wednesday December 23</p>
           <p class="deadline">Get your picks in by Wednesday 7:00 pm &middot; Scratch cutoff Thu 12:00 pm</p>
           <p class="banner-who" id="bannerWho" aria-live="polite"></p>
         </div>
@@ -532,7 +532,7 @@
         /* This week's cycle label — the same date-range string the order
            text carries. Saved-order snapshots are keyed by it, so a page
            rebuilt for a new week (new label) starts everyone clean. */
-        var CYCLE_LABEL = "Dec 14\u201316";
+        var CYCLE_LABEL = "Dec 21\u201323";
 
         /* Sizes live on each meal, exactly as the app shows them.
            price: null = the app doesn't display a price for that size. */
@@ -552,18 +552,18 @@
 
         var MENU = [
           {
-            day: "Monday", date: "Dec 14",
+            day: "Monday", date: "Dec 21",
             groups: [
               { cat: "Executive", slot: "Executive", colorVar: "var(--exec)", price: 12.97, priceNote: "$12.97 each", dishes: [
-                { name: "Steak Fajitas", protein: "Beef", spicy: false },
-                { name: "Chicken Tikka Masala", protein: "Chicken", spicy: false },
-                { name: "Blackened Pork Chop", protein: "Pork", spicy: false }
+                { name: "Tabasco Garlic Flank Steak (Beef)", protein: "Beef", spicy: true },
+                { name: "Chicken Parmesan Pasta", protein: "Chicken", spicy: false },
+                { name: "Green Chili Pork Stew", protein: "Pork", spicy: true }
               ]},
               { cat: "Chef's Choice", slot: "Chef", colorVar: "var(--chef)", sizes: CHEF_SIZES, priceNote: "$11.57 at 500 cal", dishes: [
-                { name: "Beef Jambalaya", protein: "Beef", spicy: false },
-                { name: "Scratch Hot Chicken", protein: "Chicken", spicy: true },
-                { name: "Pineapple BBQ Pork", protein: "Pork", spicy: false },
-                { name: "Roasted Red Pepper Turkey Meatloaf", protein: "Turkey", spicy: false }
+                { name: "Curry Beef", protein: "Beef", spicy: false },
+                { name: "Chicken Shawarma", protein: "Chicken", spicy: false },
+                { name: "Pomegranate Braised Pork", protein: "Pork", spicy: false },
+                { name: "Korean BBQ Turkey Stir Fry", protein: "Turkey", spicy: true }
               ]},
               { cat: "Favorites", colorVar: "var(--fav)", sizes: FAV_SIZES, priceNote: "300 cal $9.57 · 500 cal $11.57", dishes: [
                 { name: "Caribbean Jerk Turkey" }, { name: "Greek Chicken Bowl" },
@@ -587,18 +587,18 @@
             ]
           },
           {
-            day: "Wednesday", date: "Dec 16",
+            day: "Wednesday", date: "Dec 23",
             groups: [
               { cat: "Executive", slot: "Executive", colorVar: "var(--exec)", price: 12.97, priceNote: "$12.97 each", dishes: [
-                { name: "Vietnamese Lemongrass Beef", protein: "Beef", spicy: false },
-                { name: "Chicken Piccata", protein: "Chicken", spicy: false },
-                { name: "Turkey Meatball Marinara", protein: "Turkey", spicy: false }
+                { name: "Mediterranean Steak Shawarma Bowl (Beef)", protein: "Beef", spicy: false },
+                { name: "Thai Red Coconut Curry Chicken", protein: "Chicken", spicy: false },
+                { name: "Brown Butter Sage Turkey Breast", protein: "Turkey", spicy: false }
               ]},
               { cat: "Chef's Choice", slot: "Chef", colorVar: "var(--chef)", sizes: CHEF_SIZES, priceNote: "$11.57 at 500 cal", dishes: [
-                { name: "Sweet Onion Beef", protein: "Beef", spicy: false },
-                { name: "Chicken Mole", protein: "Chicken", spicy: true },
-                { name: "Korean BBQ Pork", protein: "Pork", spicy: true },
-                { name: "Calabrian Basil Turkey", protein: "Turkey", spicy: true }
+                { name: "Ginger Garlic Beef", protein: "Beef", spicy: false },
+                { name: "Mandarin Chicken", protein: "Chicken", spicy: false },
+                { name: "Paprikash Pork", protein: "Pork", spicy: false },
+                { name: "Mango Jalapeno Turkey", protein: "Turkey", spicy: true }
               ]},
               { cat: "Favorites", colorVar: "var(--fav)", sizes: FAV_SIZES, priceNote: "300 cal $9.57 · 500 cal $11.57", dishes: [
                 { name: "Balsamic Peach Chicken" }, { name: "Carne Asada Tacos" }, { name: "Cuban Braised Turkey" },
@@ -730,20 +730,20 @@
           "Wednesday|Soups|Puget Sound Clam Chowder": ["Clam Stock, Potatoes, Clams And Clam Juice, Chowder Mix, Bacon, Canola Oil, Enriched Wheat Flour, Onion, Modified Cornstarch, Salt, Celery, Cultured Dextrose, Chowder Seasoning, and Lemon Juice Concentrate.", "Contains: Milk, Shell Fish, Soy, and Wheat."],
           "Wednesday|Soups|Tomato Basil Bisque": ["Water, Diced Tomato, Heavy Cream, Tomato Paste, Cornstarch, Ground Tomato, Canola Oil, Sugar, Grated Parmesan Cheese, Basil, Sea Salt, Vegetable Broth, Yeast Extract, White Distilled Vinegar, Garlic, Parmesan Cheese Flavor, Paprika, and Turmeric.", "Contains: Milk."],
           "Wednesday|Soups|Zesty Tomato Soup": ["Vegetable Stock, Tomatoes, Yogurt, Cream, Sugar, Modified Cornstarch, Onion, Olive Oil, Parmesan Cheese Base, Garlic, Sea Salt, Spice, and Chili Pepper.", "Contains: Milk."],
-          "Monday|Chef's Choice|Beef Jambalaya": ["with Turmeric Basmati Rice, Cajun Veggie Medley, and Green Onion.", null],
-          "Monday|Chef's Choice|Scratch Hot Chicken": ["with Red Potato Wedges, Zucchini, Yellow Squash, Red Bell Pepper, and Chives.", null],
-          "Monday|Chef's Choice|Pineapple BBQ Pork": ["with Roasted Yams, Roasted Green Bean, and Grilled Pineapple.", "Contains: Mustard."],
-          "Monday|Chef's Choice|Roasted Red Pepper Turkey Meatloaf": ["with Creamy Mashed Potatoes, Roasted Brussels Sprouts, Red Pepper Coulis, and Parsley.", "Contains: Dairy."],
-          "Monday|Executive|Steak Fajitas": ["with Cilantro Lime Rice, Roasted Bell Peppers & Onions, Sour Cream, Pico De Gallo, and Cotija Cheese.", "Contains: Dairy."],
-          "Monday|Executive|Chicken Tikka Masala": ["with Cooked Basmati Rice, Zucchini & Bell Peppers, Tikka Sauce, and Cilantro.", "Contains: Dairy."],
-          "Monday|Executive|Blackened Pork Chop": ["with Mascarpone Grits, Cajun Grilled Vegetables, Dijonnaise, and Chives.", "Contains: Dairy, Egg, Mustard, and Soy."],
-          "Wednesday|Chef's Choice|Sweet Onion Beef": ["with Marble Potato, Roasted Turmeric Cauliflower, and Parsley.", null],
-          "Wednesday|Chef's Choice|Chicken Mole": ["with Cilantro Lime Rice, Zucchini, Yellow Bell Pepper, Mole Sauce, and Green Onion.", null],
-          "Wednesday|Chef's Choice|Korean BBQ Pork": ["with Basmati Rice, Asian Veggies, and Cilantro.", null],
-          "Wednesday|Chef's Choice|Calabrian Basil Turkey": ["with Basmati Rice, Steamed Broccoli, and Basil.", null],
-          "Wednesday|Executive|Vietnamese Lemongrass Beef": ["with Vermicelli Noodles, Roasted Bell Peppers, Roasted Bok Choy, Hoisin Sauce, Chopped Peanut, and Bean Sprout.", "Contains: Gluten, Peanuts, Sesame, and Soy."],
-          "Wednesday|Executive|Chicken Piccata": ["with Buttered Noodles, Roasted Broccolini, Piccata Sauce, and Parsley.", "Contains: Dairy and Gluten."],
-          "Wednesday|Executive|Turkey Meatball Marinara": ["with Boiled Rigatoni, Roasted Broccoli, Marinara Sauce, Parmesan, and Parsley.", "Contains: Dairy and Gluten."]
+          "Monday|Chef's Choice|Curry Beef": ["with Cilantro Lime Basmati Rice, Roasted Cauliflower, Red Bell Pepper, Curry Sauce, and Cilantro.", "Contains: Coconut."],
+          "Monday|Chef's Choice|Chicken Shawarma": ["with Herb Brown Rice, Shawarma Medley, and Chives.", null],
+          "Monday|Chef's Choice|Pomegranate Braised Pork": ["with Basmati Rice, Roasted Green Beans, and Pomegranate Seed.", null],
+          "Monday|Chef's Choice|Korean BBQ Turkey Stir Fry": ["with Brown Rice, Stir Fry Veggies, Korean BBQ Sauce*, and Cilantro.", "Contains: Sesame Seeds and Soy."],
+          "Monday|Executive|Tabasco Garlic Flank Steak (Beef)": ["with Cheesy Mashed Potato, Roasted Rosemary Cauliflower, and Rosemary Sprig.", "Contains: Dairy."],
+          "Monday|Executive|Chicken Parmesan Pasta": ["with Penne Marinara, Roasted Green Bean, Marinara, Mozzarella, Parmesan, and Parsley.", "Contains: Dairy and Gluten."],
+          "Monday|Executive|Green Chili Pork Stew": ["with Cumin Roasted Marble Potatoes, Grape Tomato, Tomatillo Stew, Cotija Cheese, and Cilantro.", "Contains: Dairy."],
+          "Wednesday|Chef's Choice|Ginger Garlic Beef": ["with Cilantro Lime Rice, Red Bell Pepper, English Peas, Ginger Garlic Beef Sauce, and Sesame Seeds.", "Contains: Sesame Seeds."],
+          "Wednesday|Chef's Choice|Mandarin Chicken": ["with Egg Fried Brown Rice, Asian Veggies, Mandarin Chicken Sauce, Sesame Seeds, and Green Onions.", "Contains: Egg and Sesame Seeds."],
+          "Wednesday|Chef's Choice|Paprikash Pork": ["with Jasmine Rice, Zucchini & Yellow Squash, Parsley, and White Onion.", "Contains: Dairy."],
+          "Wednesday|Chef's Choice|Mango Jalapeno Turkey": ["with Cilantro Lime Quinoa, Roasted Cauliflower, Mango Salsa*, and Cilantro.", null],
+          "Wednesday|Executive|Mediterranean Steak Shawarma Bowl (Beef)": ["with Couscous, Eggplant Vegetable Blend, Tzatziki Sauce, Feta Cheese, and Parsley.", "Contains: Dairy and Gluten."],
+          "Wednesday|Executive|Thai Red Coconut Curry Chicken": ["with Jasmine Rice, Roasted Bell Peppers, Roasted Squash, Thai Red Coconut Curry, Bean Sprout, and Cilantro.", "Contains: Coconut, Dairy, and Tree Nuts."],
+          "Wednesday|Executive|Brown Butter Sage Turkey Breast": ["with Roasted Marble Potato, Thyme Butternut Squash, Sage Browned Butter, and Sage Leaves.", "Contains: Dairy and Mustard."]
         };
 
         /* Prices stay internal — never displayed, and no totals are shown

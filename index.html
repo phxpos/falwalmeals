@@ -460,7 +460,7 @@
              alt="Meal-prep containers of sliced steak, Mongolian beef, lemon chicken, roasted vegetables and a quinoa bowl" />
         <div class="banner-text">
           <h1>Scratch Culinary</h1>
-          <p>Meal picks for Monday December 28 &amp; Wednesday December 30</p>
+          <p>Meal picks for Monday January 4</p>
           <p class="deadline">Get your picks in by Wednesday 7:00 pm &middot; Scratch cutoff Thu 12:00 pm</p>
           <p class="banner-who" id="bannerWho" aria-live="polite"></p>
         </div>
@@ -532,7 +532,7 @@
         /* This week's cycle label — the same date-range string the order
            text carries. Saved-order snapshots are keyed by it, so a page
            rebuilt for a new week (new label) starts everyone clean. */
-        var CYCLE_LABEL = "Dec 28\u201330";
+        var CYCLE_LABEL = "Jan 4";
 
         /* Sizes live on each meal, exactly as the app shows them.
            price: null = the app doesn't display a price for that size. */
@@ -542,8 +542,6 @@
 
         var BREAKFASTS_MON = ["Breakfast Burrito", "Chorizo & Eggs", "Fruit & Oatmeal Pancakes",
           "Roasted Cashew Granola", "Sausage & Spinach Scramble", "Scramble & Yams", "Turkey Sausage Scramble"];
-        var BREAKFASTS_WED = ["Applewood Bacon & Eggs", "Ground Oats Waffle", "Machaca & Egg Burrito",
-          "Machaca & Eggs", "Oatmeal & Egg White Scramble", "SC \"Mac\"Muffin", "Turkey Trucker"];
         var KIDS = ["Bacon Mac 'N Cheese", "Chicken Tenders", "Grilled Cheese", "House Ground Sliders", "Teriyaki Chicken & Broccoli"];
         var SOUPS = ["Broccoli Cheese Soup", "Chicken & Dumpling Soup", "Chicken Noodle Soup", "Chicken Tortilla Soup",
           "Puget Sound Clam Chowder", "Tomato Basil Bisque", "Zesty Tomato Soup"];
@@ -552,20 +550,20 @@
 
         var MENU = [
           {
-            day: "Monday", date: "Dec 28",
+            day: "Monday", date: "Jan 4",
             groups: [
               { cat: "Executive", slot: "Executive", colorVar: "var(--exec)", price: 12.97, priceNote: "$12.97 each", dishes: [
-                { name: "Country Fried Steak (Beef)", protein: "Beef", spicy: false },
-                { name: "Chicken Fettuccine Alfredo", protein: "Chicken", spicy: false },
-                { name: "Mediterranean Pork Tenderloin", protein: "Pork", spicy: false }
+                { name: "Beef Stroganoff", protein: "Beef", spicy: false },
+                { name: "Fried Chicken", protein: "Chicken", spicy: false },
+                { name: "Italian Pork Sausage", protein: "Pork", spicy: false }
               ]},
               { cat: "Chef's Choice", slot: "Chef", colorVar: "var(--chef)", sizes: CHEF_SIZES, priceNote: "$11.57 at 500 cal", dishes: [
-                { name: "Caribbean Braised Beef", protein: "Beef", spicy: true },
-                { name: "Sweet Chile Coconut Chicken", protein: "Chicken", spicy: true },
-                { name: "Chipotle Pineapple Pork", protein: "Pork", spicy: true },
-                { name: "Herb Turkey Meatloaf", protein: "Turkey", spicy: false }
+                { name: "Garlic Pepper Beef", protein: "Beef", spicy: false },
+                { name: "Buffalo Chicken", protein: "Chicken", spicy: true },
+                { name: "Honey Mustard Pork", protein: "Pork", spicy: false },
+                { name: "Turkey Meatball Marinara", protein: "Turkey", spicy: false }
               ]},
-              { cat: "Favorites", colorVar: "var(--fav)", sizes: FAV_SIZES, priceNote: "300 cal $9.57 · 500 cal $11.57", dishes: [
+              { cat: "Favorites", colorVar: "var(--fav)", sizes: FAV_SIZES, priceNote: "300 cal $9.57 \u00b7 500 cal $11.57", dishes: [
                 { name: "Caribbean Jerk Turkey" }, { name: "Greek Chicken Bowl" },
                 { name: "Honey Sriracha Chicken", featured: true }, { name: "Pineapple Pork Bowl" },
                 { name: "Pork Fried Rice", featured: true }, { name: "Steak Fajita Bowl" },
@@ -582,40 +580,6 @@
               { cat: "Salads", colorVar: "var(--setcat)", price: 11.57, priceNote: "$11.57 each", dishes: plain([
                 "Asian Chicken Salad", "Cobb Salad", "Southwestern Steak Salad"]) },
               { cat: "Breakfasts", colorVar: "var(--setcat)", price: 10.57, priceNote: "$10.57 each", dishes: plain(BREAKFASTS_MON) },
-              { cat: "Kids", colorVar: "var(--setcat)", price: 8.57, priceNote: "$8.57 each", dishes: plain(KIDS) },
-              { cat: "Soups", colorVar: "var(--setcat)", price: 6.00, priceNote: "$6.00 each", dishes: plain(SOUPS) }
-            ]
-          },
-          {
-            day: "Wednesday", date: "Dec 30",
-            groups: [
-              { cat: "Executive", slot: "Executive", colorVar: "var(--exec)", price: 12.97, priceNote: "$12.97 each", dishes: [
-                { name: "Steak au Poivre (Beef)", protein: "Beef", spicy: false },
-                { name: "Chicken Carbonara", protein: "Chicken", spicy: false },
-                { name: "Cane Syrup Glazed Turkey Breast", protein: "Turkey", spicy: false }
-              ]},
-              { cat: "Chef's Choice", slot: "Chef", colorVar: "var(--chef)", sizes: CHEF_SIZES, priceNote: "$11.57 at 500 cal", dishes: [
-                { name: "Beef Barbacoa", protein: "Beef", spicy: true },
-                { name: "Sweet Jalapeno Chicken", protein: "Chicken", spicy: true },
-                { name: "Pork Souvlaki", protein: "Pork", spicy: false },
-                { name: "Herb Roasted Turkey Breast", protein: "Turkey", spicy: false }
-              ]},
-              { cat: "Favorites", colorVar: "var(--fav)", sizes: FAV_SIZES, priceNote: "300 cal $9.57 · 500 cal $11.57", dishes: [
-                { name: "Balsamic Peach Chicken" }, { name: "Carne Asada Tacos" }, { name: "Cuban Braised Turkey" },
-                { name: "Honey Mustard Turkey Breast" }, { name: "Korean BBQ Flank Steak" },
-                { name: "Pork Bolognese Pasta" }, { name: "Pot Roast", featured: true }, { name: "Turkey Kofta" }
-              ]},
-              { cat: "Keto", colorVar: "var(--setcat)", price: 11.57, priceNote: "$11.57 each", dishes: plain([
-                "Balsamic Chicken", "Carne Asada Tacos", "Cuban Braised Turkey", "Ground Mustard Turkey Breast",
-                "Pork Bolognese Pasta", "Pot Roast", "Sesame Flank Steak", "Turkey Kofta"]) },
-              { cat: "Paleo", colorVar: "var(--setcat)", price: 11.57, priceNote: "$11.57 each", dishes: plain([
-                "Balsamic Peach Chicken", "Cuban Braised Turkey", "Honey Mustard Turkey Breast", "Pork Bolognese Pasta",
-                "Pot Roast", "Sesame Flank Steak", "Sesame Flank Steak Tacos"]) },
-              { cat: "Seafood", colorVar: "var(--setcat)", price: 13.57, priceNote: "$13.57 each", dishes: plain([
-                "Sesame Seared Tuna", "Shrimp & Salmon Paella", "Shrimp Fried Rice", "Shrimp Tacos", "Steelhead & Pico de Gallo"]) },
-              { cat: "Salads", colorVar: "var(--setcat)", price: 11.57, priceNote: "$11.57 each", dishes: plain([
-                "Mediterranean Salad", "Spinach Cranberry Salad", "Steakhouse Salad"]) },
-              { cat: "Breakfasts", colorVar: "var(--setcat)", price: 10.57, priceNote: "$10.57 each", dishes: plain(BREAKFASTS_WED) },
               { cat: "Kids", colorVar: "var(--setcat)", price: 8.57, priceNote: "$8.57 each", dishes: plain(KIDS) },
               { cat: "Soups", colorVar: "var(--setcat)", price: 6.00, priceNote: "$6.00 each", dishes: plain(SOUPS) }
             ]
@@ -667,55 +631,12 @@
           "Monday|Salads|Asian Chicken Salad": ["Hoisin Chicken, Hearty Greens, Snap Pea, Cucumber, Red Bell Pepper, Matchstick Carrot, Brown Rice, Cashew, and Sesame Cilantro Dressing.", "Contains: Tree Nuts."],
           "Monday|Salads|Cobb Salad": ["Herb Chicken, Romaine Lettuce, Tomato, Egg, Turkey Bacon, Avocado, Crouton, and Balsamic Dressing.", "Contains: Egg and Wheat."],
           "Monday|Salads|Southwestern Steak Salad": ["Flank Steak, Romaine Lettuce, Jicama, Corn, Black Bean, Tomato, and Cilantro Lime Dressing.", "Contains: Egg."],
-          "Wednesday|Favorites|Balsamic Peach Chicken": ["Balsamic Peach Chicken Breast, Roasted Red Potato, Roasted Green Bean, and Peach Relish.", null],
-          "Wednesday|Favorites|Carne Asada Tacos": ["Carne Asada, Corn Tortilla, Cabbage Slaw, and Salsa Verde.", "Contains: Soy."],
-          "Wednesday|Favorites|Cuban Braised Turkey": ["Cuban Braised Turkey, Cumin Black Bean, Plantain, and Mango Salsa.", null],
-          "Wednesday|Favorites|Honey Mustard Turkey Breast": ["Honey Mustard Sliced Turkey Breast, Mashed Potato, Green Bean, Honey Mustard Sauce, and Parsley.", null],
-          "Wednesday|Favorites|Korean BBQ Flank Steak": ["Korean BBQ Flank Steak, Brown Rice, Garlic Roasted Broccoli, Sesame Seed, and Cilantro.", "Contains: Soy."],
-          "Wednesday|Favorites|Pork Bolognese Pasta": ["Pork Bolognese Sauce, Brown Rice Pasta, Green Bean, and Olive Oil.", null],
-          "Wednesday|Favorites|Pot Roast": ["Beef Pot Roast, New Potato, Honey Cinnamon Carrots, and Roast Sauce.", null],
-          "Wednesday|Favorites|Turkey Kofta": ["Kofta Turkey Meatball, Turmeric Brown Rice, Red Bell Pepper, Onion, and Tzatziki Sauce.", "Contains: Milk."],
-          "Wednesday|Keto|Balsamic Chicken": ["Balsamic Chicken Breast, Broccoli, Roasted Butternut Squash, Basil, Cotija Cheese, and Extra Virgin Olive Oil.", "Contains: Milk."],
-          "Wednesday|Keto|Carne Asada Tacos": ["Carne Asada, Lettuce Cup, Cabbage Slaw, Salsa Verde, and Cotija Cheese.", "Contains: Milk."],
-          "Wednesday|Keto|Cuban Braised Turkey": ["Cuban Braised Turkey, Bell Peppers & Yellow Squash, Cotija Cheese, Cilantro, and Extra Virgin Olive Oil.", "Contains: Milk."],
-          "Wednesday|Keto|Ground Mustard Turkey Breast": ["Ground Mustard Sliced Turkey Breast, Cauliflower Pur\u00e9e, Green Bean, Ground Mustard Sauce, Parsley, Bacon Bit, White Cheddar Cheese, and Extra Virgin Olive Oil.", "Contains: Milk."],
-          "Wednesday|Keto|Pork Bolognese Pasta": ["Keto Pork Bolognese Sauce, Zucchini Noodle, Parmesan Cheese, Heavy Cream, and Olive Oil.", "Contains: Milk."],
-          "Wednesday|Keto|Pot Roast": ["Beef Pot Roast, Asparagus, Bacon Fat Leek, and Roast Sauce.", null],
-          "Wednesday|Keto|Sesame Flank Steak": ["Sesame Flank Steak, Cauliflower Fried Rice, Garlic Roasted Broccoli, Sesame Seed, Cilantro, and Extra Virgin Olive Oil.", null],
-          "Wednesday|Keto|Turkey Kofta": ["Kofta Turkey Meatball, Herb Zucchini, Red Bell Pepper, Onion, Extra Virgin Olive Oil, and Tzatziki Sauce.", null],
-          "Wednesday|Kids|Bacon Mac 'N Cheese": ["Brown Rice Pasta, Cheese Sauce, and Applewood Bacon.", "Contains: Milk."],
-          "Wednesday|Kids|Chicken Tenders": ["Chicken Tender, Apple, and Ranch.", "Contains: Wheat."],
-          "Wednesday|Kids|Grilled Cheese": ["Brioche Bread, White Cheddar Cheese, Orange, and Grape.", "Contains: Milk and Wheat."],
-          "Wednesday|Kids|House Ground Sliders": ["Beef, American Cheese, Bun, Pickle, and Tater Tots.", "Contains: Milk and Wheat."],
-          "Wednesday|Kids|Teriyaki Chicken & Broccoli": ["Teriyaki Chicken, Brown Rice, Sesame Broccoli, Sweet Teriyaki Sauce, and Sweet Teriyaki Sauce.", "Contains: Soy and Wheat."],
-          "Wednesday|Paleo|Balsamic Peach Chicken": ["Balsamic Peach Chicken Breast, Roasted Red Potato, Roasted Green Bean, and Peach Relish.", null],
-          "Wednesday|Paleo|Cuban Braised Turkey": ["Cuban Braised Turkey, Cumin Sweet Potato, Bell Peppers & Yellow Squash, and Mango Salsa.", null],
-          "Wednesday|Paleo|Honey Mustard Turkey Breast": ["Honey Mustard Sliced Turkey Breast, Cauliflower Pur\u00e9e, Green Bean, Honey Mustard Sauce, and Parsley.", null],
-          "Wednesday|Paleo|Pork Bolognese Pasta": ["Pork Bolognese Sauce, Spaghetti Squash, Green Bean, and Olive Oil.", null],
-          "Wednesday|Paleo|Pot Roast": ["Beef Pot Roast, Asparagus, Bacon Fat Leek, and Roast Sauce.", null],
-          "Wednesday|Paleo|Sesame Flank Steak": ["Sesame Flank Steak, Cauliflower Fried Rice, Garlic Roasted Broccoli, Sesame Seed, and Cilantro.", null],
-          "Wednesday|Paleo|Sesame Flank Steak Tacos": ["Sesame Flank Steak, Roasted Sweet Potato, Lettuce Cup, Cabbage Slaw, Salsa Verde, and Butternut \"Cheese\" Sauce.", null],
-          "Wednesday|Seafood|Sesame Seared Tuna": ["Sesame Seed, Tuna Filet, Sushi Rice, Asian Vegetable Stir Fry, and Tamari Sauce.", "Contains: Fish."],
-          "Wednesday|Seafood|Shrimp & Salmon Paella": ["Lemon & Garlic Roasted Shrimp, Salmon Chunk, Turmeric Basmati Rice, Pea, and Red Bell Pepper.", "Contains: Shell Fish."],
-          "Wednesday|Seafood|Shrimp Fried Rice": ["Hoisin Glazed Shrimp, Basmati Rice, Vegetable Medley, and Hoisin Sauce.", "Contains: Shell Fish."],
-          "Wednesday|Seafood|Shrimp Tacos": ["Cilantro Lime Shrimp, Corn Tortilla, Pico De Gallo, Cabbage Slaw, and Salsa Brava.", "Contains: Shell Fish."],
-          "Wednesday|Seafood|Steelhead & Pico de Gallo": ["Steelhead Trout, Cajun Spice, Turmeric Brown Rice, and Pico De Gallo.", "Contains: Fish."],
-          "Wednesday|Salads|Mediterranean Salad": ["Herb Chicken, Romaine Lettuce, Grape Tomato, Artichoke, Kalamata Olive, Garbanzo Bean, Pita Chip, and Red Wine Vinaigrette.", "Contains: Egg and Wheat."],
-          "Wednesday|Salads|Spinach Cranberry Salad": ["Herb Chicken, Spinach, Cranberry, Almond, Mandarin Orange, and Strawberry Poppy Seed Dressing.", "Contains: Milk."],
-          "Wednesday|Salads|Steakhouse Salad": ["Flank Steak, Romaine Lettuce, Arugula, Red Bell Pepper, Cucumber, Tomato, Brown Rice, Smoked Almond, and Avocado Vinaigrette.", "Contains: Tree Nuts."],
           "Monday|Breakfasts|Chorizo & Eggs": ["Egg Whole, Pork Chorizo, Cotija Cheese, Salt, and Salsa Brava.", "Contains: Egg and Milk."],
           "Monday|Breakfasts|Fruit & Oatmeal Pancakes": ["Fruit & Oatmeal Pancake, Turkey Sausage Link, and Maple Syrup.", "Contains: Egg, Milk, and Tree Nuts."],
           "Monday|Breakfasts|Roasted Cashew Granola": ["Granola.", "Contains: Tree Nuts and Wheat."],
           "Monday|Breakfasts|Sausage & Spinach Scramble": ["Egg Whole, Pork Breakfast Sausage, Spinach, Parmesan Cheese, and Salt.", "Contains: Egg and Milk."],
           "Monday|Breakfasts|Scramble & Yams": ["Egg White, Turkey Sausage Link, Tomato, Arugula, Salt, and Sweet Potato.", "Contains: Egg."],
           "Monday|Breakfasts|Turkey Sausage Scramble": ["Egg Whole, Turkey Sausage Link, White Cheddar Cheese, Tomato, and Arugula.", "Contains: Egg and Milk."],
-          "Wednesday|Breakfasts|Applewood Bacon & Eggs": ["Egg Whole, Applewood Bacon, and White Cheddar Cheese.", "Contains: Egg and Milk."],
-          "Wednesday|Breakfasts|Ground Oats Waffle": ["Oat Waffle, Turkey Sausage Link, and Apple Butter.", "Contains: Tree Nuts and Wheat."],
-          "Wednesday|Breakfasts|Machaca & Egg Burrito": ["Egg Whole, Machaca Beef, Flour Tortilla, New Potato, Salsa Brava, and Cheddar Cheese.", "Contains: Egg, Milk, and Wheat."],
-          "Wednesday|Breakfasts|Machaca & Eggs": ["Egg Whole, Machaca Beef, Red Bell Pepper, Onion, Cotija Cheese, and Salsa Brava.", "Contains: Egg and Milk."],
-          "Wednesday|Breakfasts|Oatmeal & Egg White Scramble": ["Oatmeal, Egg White, Red Bell Pepper, Onion, Turkey Bacon, and Raisin.", "Contains: Egg and Milk."],
-          "Wednesday|Breakfasts|SC \"Mac\"Muffin": ["Egg White, English Muffin, Canadian Bacon, White Cheddar Cheese, Orange, and Grape.", "Contains: Egg, Milk, and Wheat."],
-          "Wednesday|Breakfasts|Turkey Trucker": ["Egg Whole, Turkey Bacon, and Turkey Sausage Link.", "Contains: Egg."],
           "Monday|Soups|Broccoli Cheese Soup": ["Water, Whole Milk, Broccoli, Pasteurized Process Cheddar Cheese Food, Modified Food Starch, Onion, Cheddar Cheese, Sea Salt, Butter, Chicken Flavor Broth Concentrate, Sugar, Canola Oil, Gum, Onion Powder, and Annatto.", "Contains: Dairy and Milk."],
           "Monday|Soups|Chicken & Dumpling Soup": ["Water, Chicken Stock, Dumpling, Chicken Meat, Carrot, Celery, Canola Oil, Rice Flour, Nonfat Dry Milk, Onion, Cornstarch, Chicken Broth Concentrate, Olive Oil, Sugar, Chicken Fat, Butter, Sea Salt, Parsley, Celery Seed, and Turmeric.", "Contains: Egg, Milk, and Wheat."],
           "Monday|Soups|Chicken Noodle Soup": ["Chicken Stock, Enriched Noodles, Chicken Meat, Onion, Carrot, Celery, Modified Cornstarch, Sea Salt, Chicken Fat, Yeast Extract, Cultured Dextrose, Granulated Garlic, Parsley, and Black Pepper.", "Contains: Egg and Wheat."],
@@ -723,27 +644,13 @@
           "Monday|Soups|Puget Sound Clam Chowder": ["Clam Stock, Potatoes, Clams And Clam Juice, Chowder Mix, Bacon, Canola Oil, Enriched Wheat Flour, Onion, Modified Cornstarch, Salt, Celery, Cultured Dextrose, Chowder Seasoning, and Lemon Juice Concentrate.", "Contains: Milk, Shell Fish, Soy, and Wheat."],
           "Monday|Soups|Tomato Basil Bisque": ["Water, Diced Tomato, Heavy Cream, Tomato Paste, Cornstarch, Ground Tomato, Canola Oil, Sugar, Grated Parmesan Cheese, Basil, Sea Salt, Vegetable Broth, Yeast Extract, White Distilled Vinegar, Garlic, Parmesan Cheese Flavor, Paprika, and Turmeric.", "Contains: Milk."],
           "Monday|Soups|Zesty Tomato Soup": ["Vegetable Stock, Tomatoes, Yogurt, Cream, Sugar, Modified Cornstarch, Onion, Olive Oil, Parmesan Cheese Base, Garlic, Sea Salt, Spice, and Chili Pepper.", "Contains: Milk."],
-          "Wednesday|Soups|Broccoli Cheese Soup": ["Water, Whole Milk, Broccoli, Pasteurized Process Cheddar Cheese Food, Modified Food Starch, Onion, Cheddar Cheese, Sea Salt, Butter, Chicken Flavor Broth Concentrate, Sugar, Canola Oil, Gum, Onion Powder, and Annatto.", "Contains: Dairy and Milk."],
-          "Wednesday|Soups|Chicken & Dumpling Soup": ["Water, Chicken Stock, Dumpling, Chicken Meat, Carrot, Celery, Canola Oil, Rice Flour, Nonfat Dry Milk, Onion, Cornstarch, Chicken Broth Concentrate, Olive Oil, Sugar, Chicken Fat, Butter, Sea Salt, Parsley, Celery Seed, and Turmeric.", "Contains: Egg, Milk, and Wheat."],
-          "Wednesday|Soups|Chicken Noodle Soup": ["Chicken Stock, Enriched Noodles, Chicken Meat, Onion, Carrot, Celery, Modified Cornstarch, Sea Salt, Chicken Fat, Yeast Extract, Cultured Dextrose, Granulated Garlic, Parsley, and Black Pepper.", "Contains: Egg and Wheat."],
-          "Wednesday|Soups|Chicken Tortilla Soup": ["Chicken Stock, Chicken Meat, Black Beans, Corn, Tomatoes, Onion, Tortilla Chips, Hatch Green Chile, Modified Cornstarch, Lime Juice, Garlic, Chipotle Pepper Puree, Jalapeno, Corn Masa, Salt, Cumin, Chili Powder, Paprika, Oregano, and Nisin Preparation.", null],
-          "Wednesday|Soups|Puget Sound Clam Chowder": ["Clam Stock, Potatoes, Clams And Clam Juice, Chowder Mix, Bacon, Canola Oil, Enriched Wheat Flour, Onion, Modified Cornstarch, Salt, Celery, Cultured Dextrose, Chowder Seasoning, and Lemon Juice Concentrate.", "Contains: Milk, Shell Fish, Soy, and Wheat."],
-          "Wednesday|Soups|Tomato Basil Bisque": ["Water, Diced Tomato, Heavy Cream, Tomato Paste, Cornstarch, Ground Tomato, Canola Oil, Sugar, Grated Parmesan Cheese, Basil, Sea Salt, Vegetable Broth, Yeast Extract, White Distilled Vinegar, Garlic, Parmesan Cheese Flavor, Paprika, and Turmeric.", "Contains: Milk."],
-          "Wednesday|Soups|Zesty Tomato Soup": ["Vegetable Stock, Tomatoes, Yogurt, Cream, Sugar, Modified Cornstarch, Onion, Olive Oil, Parmesan Cheese Base, Garlic, Sea Salt, Spice, and Chili Pepper.", "Contains: Milk."],
-          "Monday|Chef's Choice|Caribbean Braised Beef": ["with Cilantro Lime Rice, Turmeric Roasted Cauliflower, and Pickled Red Onion.", null],
-          "Monday|Chef's Choice|Sweet Chile Coconut Chicken": ["with Turmeric Jasmine Rice, Radish, Bok Choy, Matchstick Carrots, and Cilantro.", "Contains: Coconut."],
-          "Monday|Chef's Choice|Chipotle Pineapple Pork": ["with Basmati Rice, Fajita Peppers & Onions, and Cilantro.", null],
-          "Monday|Chef's Choice|Herb Turkey Meatloaf": ["with Sweet Potato, Steamed Green Beans, Turkey Gravy, and Parsley.", null],
-          "Monday|Executive|Country Fried Steak (Beef)": ["with Garlic Red Potato, Honey Roasted Carrots, Country Gravy, Parsley, and Rosemary.", "Contains: Dairy, Gluten, and Pork."],
-          "Monday|Executive|Chicken Fettuccine Alfredo": ["with Roasted Broccolini, Alfredo Sauce, Parmesan, and Parsley.", "Contains: Dairy and Gluten."],
-          "Monday|Executive|Mediterranean Pork Tenderloin": ["with Herb Marinaded Orzo Pasta, Balsamic Roasted Brussels Sprouts, and Parsley.", "Contains: Gluten and Mustard."],
-          "Wednesday|Chef's Choice|Beef Barbacoa": ["with Pinto Beans, Fajita Peppers & Onions, and Cilantro.", null],
-          "Wednesday|Chef's Choice|Sweet Jalapeno Chicken": ["with Cilantro Lime Rice, Bell Peppers & Yellow Onion, and Cilantro.", null],
-          "Wednesday|Chef's Choice|Pork Souvlaki": ["with Marble Potatoes, Cucumber Relish, and Parsley.", null],
-          "Wednesday|Chef's Choice|Herb Roasted Turkey Breast": ["with Marble Potatoes, Roasted Asparagus, and Parsley.", null],
-          "Wednesday|Executive|Steak au Poivre (Beef)": ["with Mashed Potato, Roasted Dill Carrots, Grilled Tri Tip Au Poivre, Parsley, and Rosemary.", "Contains: Dairy."],
-          "Wednesday|Executive|Chicken Carbonara": ["with Traditional Pasta Shells, English Peas, Carbonara, Chives, and Pancetta.", "Contains: Dairy, Egg, Gluten, and Pork."],
-          "Wednesday|Executive|Cane Syrup Glazed Turkey Breast": ["with Sweet Potato Mash, Roasted Brussels Sprouts, Cane Syrup Glaze, and Chives.", "Contains: Mustard."]
+          "Monday|Chef's Choice|Garlic Pepper Beef": ["with Brown Rice, Bell Peppers & Onions, and Green Onion.", "Contains: Shellfish and Soy."],
+          "Monday|Chef's Choice|Buffalo Chicken": ["with Marble Potato, Rosemary Roasted Cauliflower, and Parsley.", "Contains: None."],
+          "Monday|Chef's Choice|Honey Mustard Pork": ["with Sweet Potato Mash, Steamed Green Beans, and Parsley.", "Contains: Mustard."],
+          "Monday|Chef's Choice|Turkey Meatball Marinara": ["with Brown Rice Pasta, Zucchini, Marinara, Parsley, and Parmesan.", "Contains: Dairy."],
+          "Monday|Executive|Beef Stroganoff": ["with Egg Noodle, Roasted Green Bean, Stroganoff Gravy, and Chives.", "Contains: Dairy, Egg, Gluten, and Soy."],
+          "Monday|Executive|Fried Chicken": ["with Macaroni & Cheese, Roasted Brussels Sprout, and Parsley.", "Contains: Dairy and Gluten."],
+          "Monday|Executive|Italian Pork Sausage": ["with Mashed Potato, Roasted Peppers & Onions, Tomato Sauce, Parsley, Green Onion, and Parmesan.", "Contains: Dairy."]
         };
 
         /* Prices stay internal — never displayed, and no totals are shown
@@ -960,9 +867,7 @@
 
         /* ----- Menu : day tabs + auto-tuck category sidebar ----- */
         var currentDayIdx = 0;
-        // One selected category, shared across both days: swapping days
-        // keeps you on the same category instead of jumping to whatever
-        // category the other day was last left on.
+        // One selected category for the single delivery day.
         var selectedCat = MENU[0].groups[0].cat;
         var sidebarTucked = false;
 
